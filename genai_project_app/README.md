@@ -1,4 +1,4 @@
-# 🤖 Mini ChatGPT – Streamlit AI App:
+# 🤖 GenAI_Prototype_Streamlit_and_LLM_Application:
 
 This project is a lightweight AI chatbot built using **Python**, **Streamlit**, and **OpenAI's GPT-4-mini** model.
 
